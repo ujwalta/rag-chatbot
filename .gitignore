@@ -1,0 +1,16 @@
+# environment
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# virtual env
+env/
+venv/
+
+# logs
+*.log
+
+data/chroma_db/
+data/memory.db
